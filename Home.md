@@ -1,2 +1,3 @@
 - [[Exploration Phase|ExplorationPhase]]
 - [[Final Project Presentation|FinalPresentation]]
+- [[How to?|HowTo]]

@@ -1,0 +1,2 @@
+# About the Exploration Phase
+A typical project will usually start with an Exploration phase. During that phase, that will last approximately 1-2 weeks, you will mostly experience with technologies that will be used in the project. Often, you will also have to explore and choose between different alternatives of the technology to be used. You will be provided with an initial project description and with several exploration tasks. Here is an [example description](https://github.com/TechnionTDK/jbs-classify/wiki/InitialDescription) of one of our projects.

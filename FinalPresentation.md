@@ -5,7 +5,7 @@ The final presentation's meeting will last approximately 1 hour:
 * 30 minutes - going over the **Scenarios** that you have prepared.
 
 ## PPT presentation
-You need to produce a relatively short PPT file (10-15 slides) that explains the essence of your project to a target audience who is not familiar with the project. Note that the PPT file will be placed in our Lab's website. Imagine a visitor that wants to learn more about your project and opens the PPT file. What would you tell him/her?
+You need to produce a relatively short PPT file (10-15 slides) that explains the essence of your project to a target audience who is not familiar with the project. Note that the PPT file will be placed in our Lab's website. Imagine a visitor who wants to learn more about your project and opens the PPT file. What would you tell him or her?
 
 Try not to make your PPT file boring (i.e., text only). Where appropriate, include screenshots, code samples, etc. Animations can also improve the reader experience.
 

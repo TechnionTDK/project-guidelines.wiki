@@ -10,3 +10,4 @@ A new infrastructure that we use called VRA, allows to create a VM *independentl
 1. When approved, follow the [instructions](http://cswp.cs.technion.ac.il/vra-access-details-how-to-browse-request-new-vm-and-work/) explained in the System's site. Note that steps 1-2 are not relevant.
 
 # How to execute a long-running process on Linux?
+If you need to execute a long-running process in your Linux machine, use the **screen** tool. Here is a [short tutorial](https://kb.iu.edu/d/acuy) explaining the basics of the **screen** command.

@@ -8,3 +8,5 @@ There are plenty of SSH clients available for Windows. We strongly recommend [Mo
 A new infrastructure that we use called VRA, allows to create a VM *independently* via a dedicated Web interface. To create a VRA VM you need to:
 1. Send a mail to Oren, asking for a permission to create VMs.
 1. When approved, follow the [instructions](http://cswp.cs.technion.ac.il/vra-access-details-how-to-browse-request-new-vm-and-work/) explained in the System's site. Note that steps 1-2 are not relevant.
+
+# How to execute a long-running process on Linux?

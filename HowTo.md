@@ -1,6 +1,9 @@
 # How to connect from home to TDK machines?
 ## Undergraduate students
-As we understand, undergraduate students cannot SSH to TDK machines via T2 anymore. Therefore, in order to access your machines from home, you need to get a VDI (Virtual Desktop Infrastructure). By that, you will be able to access from home a virtual Windows machine, and from that machine to log in to the Linux machine using SSH. Follow the [guidelines](http://cswp.cs.technion.ac.il/vdi-services/) explained in the system site.
+If you only need a command-line access (no GUI) then you may SSH to **csl2.cs.technion.ac.il** and from there SSH to one of our TDK machines (note that t2 cannot be accessed from outside the Technion).
+
+Alternatively, and in particular if you need a GUI access to the machine, you need to get a VDI (Virtual Desktop Infrastructure). Follow the [guidelines](http://cswp.cs.technion.ac.il/vdi-services/) explained in the system site.
+
 ## Graduate students
 You may of course use the VDI as described above. In case you only need SSH access, then login to csm.cs.technion.ac.il, and from csm you may SSH to the target machine.
 

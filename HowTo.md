@@ -15,3 +15,14 @@ A new infrastructure that we use called VRA, allows to create a VM *independentl
 
 # How to execute a long-running process on Linux?
 If you need to execute a long-running process in your Linux machine, use the **screen** tool. Here is a [short tutorial](https://kb.iu.edu/d/acuy) explaining the basics of the **screen** command.
+
+# How to execute SPARQL queries?
+If you need to execute SPARQL queries against the DBPedia or JBS datasets, we recommend on using our eLinda endpoint that is available at http://tdk-p6.cs.technion.ac.il:8081/search.html.
+
+Settings:
+* Set the graph name (second setting on the right). Use http://dbpedia.org for DBPedia, and http://jbs.technion.ac.il for JBS.
+* For your convenience, you may define prefixes using the *Prefixes* button. Recommended prefixes for JBS are:
+  * PREFIX jbr: <http://jbs.technion.ac.il/resource/>
+  * PREFIX jbo: <http://jbs.technion.ac.il/ontology/>
+
+Note: [this google document](https://docs.google.com/document/d/1MhTRhy99P_DytAVrMufJRUMmfHu16vKDs2y2jmT3pXo/edit?usp=sharing) contains popular queries for the JBS dataset.

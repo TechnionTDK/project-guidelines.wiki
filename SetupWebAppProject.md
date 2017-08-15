@@ -1,7 +1,7 @@
 # Setup a Web Application Project
 Some of our projects involve building a web application. Often, the students are not familiar with web technologies and therefore there is a significant learning curve at the beginning of the project. Below, we list the basic knowledge that you must have in order to create a successful project. We also provide a simple project template that you should use as a starting point for your project.
 
-# Acquiring Basic Knowledge
+# Acquiring basic knowledge
 The very first knowledge that you must acquire is:
 - HTML
 - CSS
@@ -18,8 +18,15 @@ This covers the basics. Now we explain how to setup an initial project based on 
 # Setup a Template Project
 The repository [tdk-web-template1](https://github.com/TechnionTDK/tdk-web-template1) includes a simple template for a web project. You should clone that project and use it as a starting point for your own project. The project with your changes should be pushed (committed) to a new repository that you should get.
 
-The template project includes a simple node.js web server. Read about node.js [here](https://nodejs.org/en/about/).
+The template project includes a simple node.js web server. Read about node.js [here](https://nodejs.org/en/about/). The template project includes a README file that explains:
+- How to clone the project and push to a new repository.
+- The project's structure.
+- How to execute the web server.
 
+# Communicating with a SPARQL endpoint
+Some of our web projects retrieve data from a SPARQL endpoint and then present/visualize that data in the frontend. The template project includes a JavaScript library, developed by Tal Yahav, that simplifies the communication with a SPARQL endpoint. More details may be found in the project's README. Any questions related to the library should be opened as issues in the tdk-web-template1 repo. Don't forget to mention Tal Yahav (@Talyyy).
+
+A good SPARQL tutorial may be found [here](https://jena.apache.org/tutorials/sparql.html).
 
 
 

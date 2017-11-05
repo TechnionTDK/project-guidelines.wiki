@@ -29,3 +29,8 @@ Settings:
   * PREFIX jbo: <http://jbs.technion.ac.il/ontology/>
 
 Note: [this google document](https://docs.google.com/document/d/1MhTRhy99P_DytAVrMufJRUMmfHu16vKDs2y2jmT3pXo/edit?usp=sharing) contains popular queries for the JBS dataset.
+
+# How to access the SPARQL server from my code?
+If you use JavaScript then you may want to utilize the API written by Tal Yahav [as explained here](https://github.com/TechnionTDK/project-guidelines/wiki/SetupWebAppProject).
+
+If you wish to access the endpoint from Java code (or from Android), then you should probably use the [Jena Query API](https://jena.apache.org/documentation/query/app_api.html). 

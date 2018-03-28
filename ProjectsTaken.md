@@ -11,4 +11,8 @@ Students: Liran Farhi, Chanan Ben Tal
 ## [Detecting Bavli Quotations](https://github.com/TechnionTDK/spanthera) Spanthera, possibly deep learning
 Student: Asaf Yeshurun
 - Added to spanthera team, work directly on spanthera.
-- Requested meeting after Pesach.
+- Set meeting right after Pesach - plan exploration phase.
+
+## [Deep Quotations] Utilize deep learning for quotation detection
+Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler
+- Shani has problem with registration, Don't have her GitHub username.

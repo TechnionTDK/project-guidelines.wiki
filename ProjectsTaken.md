@@ -13,6 +13,6 @@ Student: Asaf Yeshurun
 - Added to spanthera team, work directly on spanthera.
 - Set meeting right after Pesach - plan exploration phase.
 
-## [Deep Quotations] Utilize deep learning for quotation detection
+## [Deep Quotations](https://github.com/TechnionTDK/deep-quotations) Utilize deep learning for quotation detection
 Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler
 - Shani has problem with registration, Don't have her GitHub username.

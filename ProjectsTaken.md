@@ -4,9 +4,8 @@ Student: Haggai Magen
 - Issues for exploration phase [were given](https://github.com/TechnionTDK/jbs-mekorot-android/issues?q=is%3Aopen+is%3Aissue+milestone%3A2018b-exploration).
 
 ## [SPARQL Free](https://github.com/TechnionTDK/sparql-free) Exec SPARQL queries without SPARQL knowledge
-Students: Liran Farhi, Chanan Ben Tal
-- Created team and sent invitations.
-- Set initial meeting right after Pesach, where we should plan the the exploration phase.
+Students: Liran Farhi, Chanan Ben Tal  
+[Team Board](https://github.com/orgs/TechnionTDK/teams/team-sparql-free)
 
 ## [Detecting Bavli Quotations](https://github.com/TechnionTDK/spanthera) Spanthera, possibly deep learning
 Student: Asaf Yeshurun

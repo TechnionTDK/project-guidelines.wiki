@@ -13,5 +13,5 @@ Student: Asaf Yeshurun
 - Set meeting right after Pesach - plan exploration phase.
 
 ## [Deep Quotations](https://github.com/TechnionTDK/deep-quotations) Utilize deep learning for quotation detection
-Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler
+Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler (shanikl)
 - Shani has problem with registration, Don't have her GitHub username.

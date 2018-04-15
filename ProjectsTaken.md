@@ -13,6 +13,11 @@ Teams: [Spanthera-2018b](https://github.com/orgs/TechnionTDK/teams/team-spanther
 - Added to spanthera team, work directly on spanthera.
 - Set meeting right after Pesach - plan exploration phase.
 
+## Gilad Atias, Extending Sulamot Web App
+Repo: [jbs-search](https://github.com/TechnionTDK/jbs-search)  
+Student: GiladAtias  
+Teams: [jbs-search](https://github.com/orgs/TechnionTDK/teams/team-jbs-search)
+
 ## [Deep Quotations](https://github.com/TechnionTDK/deep-quotations) Utilize deep learning for quotation detection
 Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler (shanikl)
 - Shani has problem with registration, Don't have her GitHub username.

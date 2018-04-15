@@ -7,8 +7,9 @@ Student: Haggai Magen
 Students: Liran Farhi, Chanan Ben Tal  
 [Team Board](https://github.com/orgs/TechnionTDK/teams/team-sparql-free)
 
-## [Detecting Bavli Quotations](https://github.com/TechnionTDK/spanthera) Spanthera, possibly deep learning
-Student: Asaf Yeshurun
+## Asaf Yeshurun, [Detecting Bavli Quotations](https://github.com/TechnionTDK/spanthera)
+Student: Asaf Yeshurun (asafyeshurun)
+Teams: [Spanthera-2018b](https://github.com/orgs/TechnionTDK/teams/team-spanthera-2018b), [Spanthera](https://github.com/orgs/TechnionTDK/teams/jbs-team-spanthera)
 - Added to spanthera team, work directly on spanthera.
 - Set meeting right after Pesach - plan exploration phase.
 

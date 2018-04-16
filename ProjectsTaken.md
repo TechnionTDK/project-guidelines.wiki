@@ -1,7 +1,8 @@
 # Spring 2018
-## [Android Sulamot](https://github.com/TechnionTDK/jbs-mekorot-android) - Continue Sulamot app
-Student: Haggai Magen
-- Issues for exploration phase [were given](https://github.com/TechnionTDK/jbs-mekorot-android/issues?q=is%3Aopen+is%3Aissue+milestone%3A2018b-exploration).
+## Haggai Magen, Android Sulamot (continue Sulamot app)
+Username: haggaimagen  
+Repo: https://github.com/TechnionTDK/jbs-mekorot-android  
+Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-mekorot-android
 
 ## [SPARQL Free](https://github.com/TechnionTDK/sparql-free) Exec SPARQL queries without SPARQL knowledge
 Students: Liran Farhi, Chanan Ben Tal  

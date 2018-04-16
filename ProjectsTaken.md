@@ -16,7 +16,7 @@ Teams: [Spanthera-2018b](https://github.com/orgs/TechnionTDK/teams/team-spanther
 
 ## Gilad Atias, Extending Sulamot Web App
 Username: GiladAtias  
-Repo: https://github.com/TechnionTDK/jbs-search
+Repo: https://github.com/TechnionTDK/jbs-search  
 Teams: https://github.com/orgs/TechnionTDK/teams/team-jbs-search
 
 ## [Deep Quotations](https://github.com/TechnionTDK/deep-quotations) Utilize deep learning for quotation detection

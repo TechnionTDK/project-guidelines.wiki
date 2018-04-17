@@ -20,5 +20,5 @@ Repo: https://github.com/TechnionTDK/jbs-search
 Teams: https://github.com/orgs/TechnionTDK/teams/team-jbs-search
 
 ## [Deep Quotations](https://github.com/TechnionTDK/deep-quotations) Utilize deep learning for quotation detection
-Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler (shanikl)
+Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler (shanikl)  
 Team: https://github.com/orgs/TechnionTDK/teams/team-deep-quotations

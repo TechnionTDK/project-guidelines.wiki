@@ -1,4 +1,9 @@
 # Spring 2018
+## Jordan Chemouhoum, JBS & Machine Learning
+Username: JordanChe
+Repo: https://github.com/TechnionTDK/jbs-ml
+Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-ml
+
 ## Haggai Magen, Android Sulamot (continue Sulamot app)
 Username: haggaimagen  
 Repo: https://github.com/TechnionTDK/jbs-mekorot-android  

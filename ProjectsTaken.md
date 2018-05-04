@@ -1,7 +1,7 @@
 # Spring 2018
 ## Jordan Chemouhoum, JBS & Machine Learning
-Username: JordanChe
-Repo: https://github.com/TechnionTDK/jbs-ml
+Username: JordanChe  
+Repo: https://github.com/TechnionTDK/jbs-ml  
 Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-ml
 
 ## Haggai Magen, Android Sulamot (continue Sulamot app)
@@ -9,15 +9,14 @@ Username: haggaimagen
 Repo: https://github.com/TechnionTDK/jbs-mekorot-android  
 Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-mekorot-android
 
-## [SPARQL Free](https://github.com/TechnionTDK/sparql-free) Exec SPARQL queries without SPARQL knowledge
+## SPARQL Free, exec SPARQL queries without SPARQL knowledge
 Students: Liran Farhi, Chanan Ben Tal  
-[Team Board](https://github.com/orgs/TechnionTDK/teams/team-sparql-free)
+Repo: https://github.com/TechnionTDK/sparql-free  
+Team: https://github.com/orgs/TechnionTDK/teams/team-sparql-free
 
 ## Asaf Yeshurun, [Detecting Bavli Quotations](https://github.com/TechnionTDK/spanthera)
-Student: Asaf Yeshurun (asafyeshurun)
+Username: asafyeshurun  
 Teams: [Spanthera-2018b](https://github.com/orgs/TechnionTDK/teams/team-spanthera-2018b), [Spanthera](https://github.com/orgs/TechnionTDK/teams/jbs-team-spanthera)
-- Added to spanthera team, work directly on spanthera.
-- Set meeting right after Pesach - plan exploration phase.
 
 ## Gilad Atias, Extending Sulamot Web App
 Username: GiladAtias  

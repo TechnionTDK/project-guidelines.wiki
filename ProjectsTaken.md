@@ -14,7 +14,7 @@ Students: Liran Farhi, Chanan Ben Tal
 Repo: https://github.com/TechnionTDK/sparql-free  
 Team: https://github.com/orgs/TechnionTDK/teams/team-sparql-free
 
-## Asaf Yeshurun, [Detecting Bavli Quotations](https://github.com/TechnionTDK/spanthera)
+## Asaf Yeshurun, [Detecting Bavli Quotations](https://github.com/TechnionTDK/find-quotations)
 Username: asafyeshurun  
 Teams: [Spanthera-2018b](https://github.com/orgs/TechnionTDK/teams/team-spanthera-2018b), [Spanthera](https://github.com/orgs/TechnionTDK/teams/jbs-team-spanthera)
 

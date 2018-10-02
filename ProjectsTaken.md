@@ -1,10 +1,10 @@
 # Spring 2018
-## Jordan Chemouhoum, JBS & Machine Learning
+## DONE: Jordan Chemouhoum, JBS & Machine Learning
 Username: JordanChe  
 Repo: https://github.com/TechnionTDK/jbs-ml  
 Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-ml
 
-## Haggai Magen, Android Sulamot (continue Sulamot app)
+## Haggai Magen, Android Sulamot (continues Sulamot app)
 Username: haggaimagen  
 Repo: https://github.com/TechnionTDK/jbs-mekorot-android  
 Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-mekorot-android
@@ -23,6 +23,7 @@ Username: GiladAtias
 Repo: https://github.com/TechnionTDK/jbs-search  
 Teams: https://github.com/orgs/TechnionTDK/teams/team-text-explorer
 
-## [Deep Quotations](https://github.com/TechnionTDK/deep-quotations) Utilize deep learning for quotation detection
+## DONE: Utilize deep learning for quotation detection
 Students: Uriel Hai (urielha), Mendi Halpern (mendi23), Shani Keler (shanikl)  
+Repo: https://github.com/TechnionTDK/deep-quotations
 Team: https://github.com/orgs/TechnionTDK/teams/team-deep-quotations

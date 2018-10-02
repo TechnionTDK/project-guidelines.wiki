@@ -1,3 +1,9 @@
+# Summer 2018
+## Python API for Linked Data
+Hanan Sabo and David Cohen
+Repo: https://github.com/TechnionTDK/ldpy
+Team: https://github.com/orgs/TechnionTDK/teams/team-ldpy
+
 # Spring 2018
 ## DONE: Jordan Chemouhoum, JBS & Machine Learning
 Username: JordanChe  

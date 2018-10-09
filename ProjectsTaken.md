@@ -5,6 +5,9 @@ Repo: https://github.com/TechnionTDK/ldpy
 Team: https://github.com/orgs/TechnionTDK/teams/team-ldpy
 
 # Spring 2018
+## Dor Nisenhouse, new "Amud" for JBS text elements
+Team: https://github.com/orgs/TechnionTDK/teams/team-jbs-psukim-ui/
+
 ## DONE: Jordan Chemouhoum, JBS & Machine Learning
 Username: JordanChe  
 Repo: https://github.com/TechnionTDK/jbs-ml  

@@ -1,3 +1,9 @@
+# Winter 2019
+## Sage detection
+Yuval Shildan and Nevo Agmon
+Repo: https://github.com/TechnionTDK/sage-detection
+Team: https://github.com/orgs/TechnionTDK/teams/team-sage-detection
+
 # Summer 2018
 ## Python API for Linked Data
 Hanan Sabo and David Cohen

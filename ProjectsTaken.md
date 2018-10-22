@@ -1,8 +1,21 @@
 # Winter 2019
+## Wikipedia entity linking
+Two teams are working on this task.  
+We have a shared team for shared communication:  
+[team-wiki-entity-linking](https://github.com/orgs/TechnionTDK/teams/team-wiki-entity-linking)  
+
+**Shir and Tal**  
+team: team-wiki-entity-linking1  
+repo: wiki-entity-linking1  
+**Hassan and Hadeel**  
+team: team-wiki-entity-linking2   
+repo: wiki-entity-linking2
+
+
 ## Sage detection
-Yuval Shildan and Nevo Agmon
-Repo: https://github.com/TechnionTDK/sage-detection
-Team: https://github.com/orgs/TechnionTDK/teams/team-sage-detection
+Yuval Shildan and Nevo Agmon  
+Repo: https://github.com/TechnionTDK/sage-detection  
+Team: https://github.com/orgs/TechnionTDK/teams/team-sage-detection  
 
 # Summer 2018
 ## Python API for Linked Data

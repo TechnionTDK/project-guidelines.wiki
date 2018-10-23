@@ -4,7 +4,7 @@ Two teams are working on this task.
 We have a shared team for shared communication:  
 [team-wiki-entity-linking](https://github.com/orgs/TechnionTDK/teams/team-wiki-entity-linking)  
 Shared repo (for exploration phase):  
-https://github.com/TechnionTDK/team-wiki-entity-linking-shared
+https://github.com/TechnionTDK/wiki-entity-linking-shared
 
 **Shir and Tal**  
 team: team-wiki-entity-linking1  

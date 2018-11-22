@@ -17,7 +17,7 @@ A new infrastructure that we use called VRA, allows to create a VM *independentl
 1. When approved, follow the [instructions](http://cswp.cs.technion.ac.il/vra-access-details-how-to-browse-request-new-vm-and-work/) explained in the System's site. Note that steps 1-2 are not relevant.
 
 # How to execute a long-running process on Linux?
-If you need to execute a long-running process in your Linux machine, use the **screen** tool. Here is a [short tutorial](https://kb.iu.edu/d/acuy) explaining the basics of the **screen** command.
+If you need to execute a long-running process in your Linux machine, use the **screen** tool. Here is a [short video tutorial](https://www.youtube.com/watch?v=3txYaF_IVZQ) explaining the basics. You may also check this [written tutorial](https://kb.iu.edu/d/acuy).
 
 # How to execute SPARQL queries?
 If you need to execute SPARQL queries against the DBPedia or JBS datasets, we recommend on using our eLinda endpoint that is available at http://tdk-p6.cs.technion.ac.il:8081/search.html.

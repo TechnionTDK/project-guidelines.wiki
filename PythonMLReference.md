@@ -4,14 +4,15 @@ We assume you have your data as a Pandas DataFrame (in a variable *df*).
 
 ## Data exploration
 ```python
+# general
+df.dtypes
+df.shape
+
 # head, tail
 df.head()
 df.head(n=5)
 df.tail()
 df.tail(n=5)
-
-# see datatypes
-df.dtypes
 
 # get value counts for column
 df['col'].value_counts()

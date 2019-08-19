@@ -12,3 +12,4 @@ Some important notes:
       "eslint:recommended"
     ],
 ```
+It is related to the babel config that we choose in the skeleton step.

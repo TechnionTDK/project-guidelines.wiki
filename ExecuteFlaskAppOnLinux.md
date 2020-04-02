@@ -27,8 +27,8 @@ pip install -r requirements.txt
 ```
 - Run the server:
 ```
-sudo env/bin/python app.py
+python app.py // if PermissionDenied see notes
 ```
 Notes:
-- For 443/80 we need sudo, do not use `sudo python app.py` since sudo does not recognize environment vars.
+- For ports such as 443/80 you need sudo, use ```sudo env/bin/python app.py``` (and not `sudo python app.py` since sudo does not recognize environment vars).
 - The server is run in development mode, deployment mode is not covered here).

@@ -1,0 +1,34 @@
+# Install and Execute a Flask App on Linux
+
+Assumptions:
+- You develop on Windows but deploy on Linux.
+- You have a Flask project in GitHub.
+- You project has a [Python Virtual Environment](https://docs.python.org/3/tutorial/venv.html) and a requirements.text file for the dependencies.
+- You have python 3.6+ installed (we had to upgrade our Linux 16.04 to python 3.7 as e.g. described [here](https://websiteforstudents.com/installing-the-latest-python-3-7-on-ubuntu-16-04-18-04/).
+- You have sudo permissions on the machine.
+- For DMZ machines open ports are 80 and 443. Set your Flask app to run on 443.
+
+Now follow these steps (for python3.7 that we use):
+- Clone the project and change to project directory.
+- Create a Virtual Python Environment (You may need to ```sudo apt-get install python3.7-venv```)
+```
+python3.7 -m venv env
+```
+(This will create the env/ directory.)
+- Activate the environment:
+```
+screen // from this point we work in a dedicated screen for a long-running process.
+source env/bin/activate
+```
+(Windows: ```source env/Scripts/activate.bat``` // use Git for Windows SHELL).
+- Install dependencies:
+```
+pip install -r requirements.txt
+```
+- Run the server:
+```
+sudo env/bin/python app.py
+```
+Notes:
+- For 443/80 we need sudo, do not use `sudo python app.py` since sudo does not recognize environment vars.
+- The server is run in development mode, deployment mode is not covered here).

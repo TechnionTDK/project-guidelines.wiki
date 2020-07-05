@@ -18,6 +18,9 @@ See command in [1]
 this is probably the command we need to install the icons...)
 - Open Visual Code on the project.
 
+More installations
+- yarn add axios (for http connections)
+
 ## Previous notes
 - We got weird errors from the linter. We had to modify an entry in package.json to the following:
 ```
@@ -27,3 +30,10 @@ this is probably the command we need to install the icons...)
     ],
 ```
 It is related to the babel config that we choose in the skeleton step.
+
+# Create a Flask backend
+- Create backend/ folder within the previous project, cd backend.
+- Create a Virtual Environment as explained [here](https://docs.python.org/3/tutorial/venv.html).
+- Activate the environment: source env/Scripts/activate
+- Install Flask: pip install -U Flask
+- Install flask-cors: pip install -U flask-cors

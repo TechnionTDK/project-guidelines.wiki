@@ -4,7 +4,7 @@ Assumptions:
 - You develop on Windows but deploy on Linux.
 - You have a Flask project in GitHub.
 - You project has a [Python Virtual Environment](https://docs.python.org/3/tutorial/venv.html) and a requirements.text file for the dependencies.
-- You have python 3.6+ installed (we had to upgrade our Linux 16.04 to python 3.7 as e.g. described [here](https://websiteforstudents.com/installing-the-latest-python-3-7-on-ubuntu-16-04-18-04/).
+- You have python 3.6+ installed (we had to upgrade our Linux 16.04 to python 3.7 as e.g. described [here](https://websiteforstudents.com/installing-the-latest-python-3-7-on-ubuntu-16-04-18-04/), or [here](https://medium.com/analytics-vidhya/installing-python-3-8-3-66701d3db134) for python 3.8 (note: after step 2 run `sudo apt update`).
 - You have sudo permissions on the machine.
 - For DMZ machines open ports are 80 and 443. Set your Flask app to run on 443.
 

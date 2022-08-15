@@ -4,6 +4,7 @@ This guide explains how to setup a Vue.js app with Flask backend on Windows.
 1. https://cli.vuejs.org/guide/installation.html
 2. https://cli.vuejs.org/guide/creating-a-project.html
 3. https://testdriven.io/blog/developing-a-single-page-app-with-flask-and-vuejs/
+4. https://www.freecodecamp.org/news/how-to-build-a-single-page-application-using-vue-js-vuex-vuetify-and-firebase-838b40721a07/ (another good tutorial)
 
 ## Install Vue CLI
 - You should first install 'Git for Windows'. This utility provides a Bash (linux like) shell that you will use basically for all commands listed below.

@@ -22,6 +22,7 @@ Notes:
 - Note to select "Manually select features" and then set the features as explained in the link.
 - (For the record: We had an error "Vue packages version mismatch error". Solution: opened package.json of vue-template-compiler and changed version to 2.6.11)
 - Add Vuetify to the new project: https://vuetifyjs.com/en/getting-started/quick-start/
+(Note: use `vue add` and not `yarn add`!)
 - Install material design icons:
 ```
 yarn add material-design-icons-iconfont -D

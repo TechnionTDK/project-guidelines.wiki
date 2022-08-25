@@ -1,6 +1,7 @@
 # Install and Execute a Vue.JS App on Linux
 
 - Install/Update node and npm (make sure you have the latest versions).
+  - https://github.com/nodesource/distributions/blob/master/README.md
 - Install Vue CLI
 ```
 sudo npm install -g @vue/cli

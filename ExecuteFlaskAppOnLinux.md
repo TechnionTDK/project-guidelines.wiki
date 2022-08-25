@@ -31,5 +31,11 @@ python app.py // if PermissionDenied see notes
 ```
 Notes:
 - For ports such as 443/80 you need sudo, use ```sudo env/bin/python app.py``` (and not `sudo python app.py` since sudo does not recognize environment vars).
-- A better and more secure option is to run on port 80 as a regular user. See [this link for configuration](https://gist.github.com/justinmklam/f13bb53be9bb15ec182b4877c9e9958d).
+- A better and more secure option is to run on port 80 as a regular user:
+```# Configure access to port 80
+sudo touch /etc/authbind/byport/80
+sudo chmod 777 /etc/authbind/byport/80
+authbind --deep python app.py
+```
+(Taken from [this link](https://gist.github.com/justinmklam/f13bb53be9bb15ec182b4877c9e9958d)).
 - The server is run in development mode, deployment mode is not covered here).

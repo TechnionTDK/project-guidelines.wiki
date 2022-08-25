@@ -19,3 +19,4 @@ npm run build # build app to dist/ directory
 screen
 http-server dist/ # defaults to 8080, to change use e.g. sudo http-server -p 80 dist/ (sudo for non user ports)
 ```
+- A better and more secure option is to run on port 80 as a regular user. See [this link for configuration](https://gist.github.com/justinmklam/f13bb53be9bb15ec182b4877c9e9958d).

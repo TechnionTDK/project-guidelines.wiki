@@ -30,6 +30,7 @@ pip install -r requirements.txt
 python app.py // if PermissionDenied see notes
 ```
 Notes:
+- For the machine to be accesses from outside, use ```app.run(host='0.0.0.0', port=port)```.
 - For ports such as 443/80 you need sudo, use ```sudo env/bin/python app.py``` (and not `sudo python app.py` since sudo does not recognize environment vars).
 - A better and more secure option is to run on port 80 as a regular user:
 ```# Configure access to port 80
